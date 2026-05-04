@@ -35,9 +35,9 @@ export default function Otp({ otpLength = 6 }) {
     setOtpFields(copyOtpField);
   };
 
-  // useEffect(() => {
-  //   ref.current["0"].focus();
-  // }, []);
+  useEffect(() => {
+    ref.current["0"].focus();
+  }, []);
 
   return (
     <div className="container">
